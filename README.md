@@ -1,4 +1,4 @@
-# Multi-AI Interactive Notebook
+# Multi-Task AI Interactive Notebook
 
 This project is a **Python notebook** that integrates multiple AI models into an interactive interface using **Gradio tabs**. It supports a wide range of AI tasks, including text summarization, translation, image and audio generation, sentiment analysis, question answering, and zero-shot classification.
 
