@@ -17,7 +17,7 @@ Eight Gradio tabs share one prompt box in this Google Colab notebook. Each tab c
 
 1. Open the notebook in a Google Colab GPU runtime. It installs CUDA 12.4 builds of PyTorch, Torchvision and Torchaudio and explicitly loads the models on CUDA.
 2. Add a Hugging Face read token named `HF_TOKEN` to Colab Secrets and grant the notebook access. The image tab needs access to the configured `stabilityai/stable-diffusion-2` checkpoint.
-3. Run the cells in order. The final cell launches Gradio after the model and dataset downloads finish. Select a tab, enter the input and click its button. [Open in Colab](https://colab.research.google.com/github/eGKEL/MultiTask_HuggingFace_AI/blob/main/pipeline.ipynb)
+3. Run the cells in order. The final cell launches Gradio after the model and dataset downloads finish. Select a tab, enter the input and click its button. [Open in Colab](https://colab.research.google.com/github/hrant-iskandaryan/MultiTask_HuggingFace_AI/blob/main/pipeline.ipynb)
 
 ## Runtime notes
 
